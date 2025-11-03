@@ -26,6 +26,10 @@ body{
     
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* navbar header */
 
 header{
@@ -91,6 +95,14 @@ header{
 
 /* main section banner */
 
+section {
+  scroll-margin-top: 80px; /* ป้องกันโดน header ทับ */
+}
+
+#projects,  #about, #contact {
+  scroll-margin-top: 80px;
+}
+
 .banner{
     display: flex;
     justify-content: space-around;
@@ -98,6 +110,7 @@ header{
     margin: 80px 10px;
     width: auto;
     height: 423px;
+    gap: 25rem;
     
     .banner-left{
         width: 537px;
@@ -427,7 +440,8 @@ header{
 .aboutme{
     width: auto;
     height: 510px;
-    margin: 80px 0;
+    margin: 100px 0;
+    margin-bottom: 280px;
 
     .aboutme-title{
     display: flex;
